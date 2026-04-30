@@ -1,0 +1,255 @@
+AHORA EL HMTL
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donde Yaneth - Fruver Express</title>
+
+<link rel="icon" href="img/icon.jpeg">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="logo">
+        <img src="img/logo.jpeg">
+    </div>
+
+    <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#mision">Misión y Visión</a>
+        <a href="#como">Cómo funciona</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+<button class="btn-login">Ingresar</button>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <h1>Frutas frescas directo a tu hogar</h1>
+        <p>Más de 40 años de tradición y calidad</p>
+        <button onclick="toggleAuth()">Comprar ahora</button>
+    </div>
+</section>
+
+<!-- ================= HISTORIA ================= -->
+<section id="historia">
+    <div class="card-box">
+
+        <div class="text">
+            <h2>Nuestra Historia</h2>
+
+            <p>
+                Nuestro negocio nace gracias al esfuerzo de nuestra abuela,
+                quien durante más de <strong>40 años</strong> ha trabajado con dedicación
+                en la venta de frutas y verduras.
+            </p>
+
+            <p>
+                Su compromiso, responsabilidad y amor por el servicio han permitido
+                construir relaciones con los mejores proveedores, garantizando siempre
+                productos frescos y de excelente calidad.
+            </p>
+
+            <p>
+                Hoy continuamos su legado, llevando lo mejor del campo directamente
+                a tu hogar.
+            </p>
+        </div>
+
+        <div class="img">
+            <img src="img/frutas.jpg">
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= MISION Y VISION ================= -->
+<section id="mision">
+
+    <h2>Misión y Visión</h2>
+
+    <div class="mision-vision">
+
+        <div class="box">
+            <h3>Misión</h3>
+            <p>
+                Nuestra misión es ofrecer frutas y verduras frescas de la más alta calidad,
+                garantizando productos saludables directamente del campo a tu hogar.
+                Nos comprometemos a brindar un servicio confiable, cercano y rápido,
+                basado en la honestidad, el respeto y el amor por nuestros clientes.
+                Buscamos mejorar la calidad de vida de las familias a través de una
+                alimentación sana y accesible.
+            </p>
+        </div>
+
+        <div class="box">
+            <h3>Visión</h3>
+            <p>
+                Nuestra visión es convertirnos en un referente en la distribución de
+                productos agrícolas en la región, destacándonos por la excelencia,
+                la innovación y el compromiso con nuestros clientes. Aspiramos a crecer
+                sin perder nuestros valores familiares, fortaleciendo relaciones con
+                proveedores y brindando cada día un mejor servicio a la comunidad.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= COMO FUNCIONA ================= -->
+<section id="como">
+
+    <h2>¿Cómo funciona?</h2>
+
+    <div class="accordion">
+
+        <div class="item">
+            <button>1. Crear cuenta</button>
+            <p>Debes registrarte ingresando usuario, contraseña (mínimo 8 caracteres) y teléfono.</p>
+        </div>
+
+        <div class="item">
+            <button>2. Iniciar sesión</button>
+            <p>No podrás realizar pedidos si no tienes una cuenta registrada.</p>
+        </div>
+
+        <div class="item">
+            <button>3. Seleccionar pedido</button>
+            <p>Elige los productos que deseas comprar.</p>
+        </div>
+
+        <div class="item">
+            <button>4. Completar formulario</button>
+            <p>Ingresa tu dirección y datos para el envío.</p>
+        </div>
+
+        <div class="item">
+            <button>5. Recibir pedido</button>
+            <p>Tu pedido llegará fresco y en el menor tiempo posible.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= OPINIONES ================= -->
+<section id="opiniones">
+
+    <h2>Opiniones</h2>
+
+    <form class="form-opinion">
+
+        <input type="text" placeholder="Nombre" required>
+
+        <textarea placeholder="Escribe tu opinión" required></textarea>
+
+        <div class="stars">
+            <span onclick="rate(1)">★</span>
+            <span onclick="rate(2)">★</span>
+            <span onclick="rate(3)">★</span>
+            <span onclick="rate(4)">★</span>
+            <span onclick="rate(5)">★</span>
+        </div>
+
+        <button>Enviar opinión</button>
+
+    </form>
+
+</section>
+
+<!-- ================= UBICACION ================= -->
+<section id="ubicacion">
+
+    <h2>Ubicación</h2>
+
+    <div class="mapa">
+        <iframe src="https://www.google.com/maps?q=Líbano+Tolima&output=embed"></iframe>
+    </div>
+
+</section>
+
+<!-- ================= CONTACTO ================= -->
+<section id="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <form>
+
+        <input type="text" placeholder="Nombre" required>
+        <input type="tel" placeholder="Teléfono" required>
+        <textarea placeholder="Mensaje"></textarea>
+
+        <button>Enviar</button>
+
+    </form>
+
+</section>
+
+<section class="auth">
+
+    <div class="auth-box">
+
+        <span class="close">✖</span>
+
+        <!-- OPCIONES -->
+        <div class="auth-options">
+            <button id="btnLogin">Iniciar Sesión</button>
+            <button id="btnRegister">Registrarse</button>
+        </div>
+
+        <!-- LOGIN -->
+        <div class="login form hidden">
+            <h2>Iniciar sesión</h2>
+            <input type="text" placeholder="Usuario">
+            <input type="password" placeholder="Contraseña">
+            <button id="loginSubmit">Entrar</button>
+        </div>
+
+        <!-- REGISTRO -->
+        <div class="register form hidden">
+            <h2>Registro</h2>
+            <input type="text" placeholder="Usuario">
+            <input type="password" placeholder="Contraseña (mínimo 8)">
+            <button id="registerSubmit">Continuar</button>
+        </div>
+
+       <div class="direccion form hidden">
+    <h2>Datos de entrega</h2>
+
+    <input type="text" placeholder="Nombre">
+    <input type="text" placeholder="Apellido">
+    <input type="email" placeholder="Correo">
+    <input type="tel" placeholder="Teléfono">
+
+    <select id="municipio">
+        <option value="">Selecciona municipio</option>
+        <option value="libano">Líbano</option>
+        <option value="otro">Otro</option>
+    </select>
+
+    <input type="text" placeholder="Dirección">
+    <input type="text" placeholder="Detalles (casa roja, segundo piso)">
+    <input type="text" placeholder="Ubicación">
+
+    <p id="promo"></p>
+
+    <!-- BOTONES SOLO AQUÍ -->
+    <div class="acciones">
+        <button id="volverBtn">Volver</button>
+        <button id="finalizarBtn">Finalizar compra</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
